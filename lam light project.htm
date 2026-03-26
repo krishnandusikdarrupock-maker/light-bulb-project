@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Light Bulb Project</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            margin-top: 50px;
+            background-color: black;
+            color: white;
+            transition: 0.5s;
+            overflow: hidden;
+        }
+
+        img {
+            width: 150px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 16px;
+        }
+
+        /* Background Name Style */
+        #nameBg {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 60px;
+            opacity: 0;
+            color: rgba(0,0,0,0.1);
+            pointer-events: none;
+            transition: 0.5s;
+        }
+    </style>
+</head>
+
+<body id="body">
+
+<h1>💡 Light Bulb Project</h1>
+
+<img id="bulb" src="https://www.w3schools.com/js/pic_bulboff.gif">
+
+<br>
+
+<button onclick="turnOn()">Turn ON</button>
+<button onclick="turnOff()">Turn OFF</button>
+
+<!-- Your Name in Background -->
+<div id="nameBg">Krishnandu Sikdar</div>
+
+<script>
+    function turnOn() {
+        document.getElementById("bulb").src =
+        "https://www.w3schools.com/js/pic_bulbon.gif";
+
+        document.getElementById("body").style.backgroundColor = "white";
+        document.getElementById("body").style.color = "black";
+
+        document.getElementById("nameBg").style.opacity = "1";
+    }
+
+    function turnOff() {
+        document.getElementById("bulb").src =
+        "https://www.w3schools.com/js/pic_bulboff.gif";
+
+        document.getElementById("body").style.backgroundColor = "black";
+        document.getElementById("body").style.color = "white";
+
+        document.getElementById("nameBg").style.opacity = "0";
+    }
+</script>
+
+</body>
+</html>
